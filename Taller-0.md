@@ -4,15 +4,14 @@ Es un framework para crear aplicaciones que usan multi-hilos
 
 Instalación:
 
-![](https://drive.google.com/uc?id=1hEqbLQqydLe8M27Cr5NX5PWKkXHdGmXq)
+![](https://github.com/Takezo316/PruebasAutomaticas/blob/master/imgs/node4.PNG)
 
 ## Google Lighthouse
 
 Es una herramienta para determinar la calidad de una página web. También puede usarse para auditar los sitios web y saber su performance, accesibilidad así como otras características que un sitio web debe tener.
 
-![](https://drive.google.com/uc?id=1-f1b94EkkquOxkwBbqN2JewzX3C3Epis)
+![](https://github.com/Takezo316/PruebasAutomaticas/blob/master/imgs/light1.PNG?raw=true)
 
-![](https://drive.google.com/uc?id=1zJA2T2oxIsAMKQghOIJEC06i5xXDVBL5)
 
 ### Sitios auditados
 Processmaker (https://processmaker.com)
@@ -40,13 +39,11 @@ Es una herramienta de linea de comando que permite realizar conexiones a disposi
 
 ## Android SDK tools
 Instalación:
-![](https://drive.google.com/uc?id=1CUvBUzxMGoecL69usTcZwbtloPAgp-7H)
 
-![](https://drive.google.com/uc?id=1S2wqgztoGs3YHI2drAJzjgxo8JwK6D79)
+![](https://raw.githubusercontent.com/Takezo316/PruebasAutomaticas/master/imgs/android2.PNG)
 
-![](https://drive.google.com/uc?id=1bPEx_UVvIJG8fXC3kHyfjeUvUhguj8y9)
+![](https://raw.githubusercontent.com/Takezo316/PruebasAutomaticas/master/imgs/android3.PNG)
 
-![](https://drive.google.com/uc?id=1hUbwRPaVS6uU5xVAMGemdP60vuwqBJFm)
 
 **Device Emulator:** Sirve para probar en tiempo de ejecucion las apps que se desarrollan y se puede usar para emular en diferentes versiones y tipo sde dispositivos móbiles.
 
@@ -57,9 +54,9 @@ Instalación:
 ## Docker
 Instalación:
 
-![](https://drive.google.com/uc?id=13sXcvhQJ8_ohu9wuP8pIIrtiGfHk7liQ)
-
-![](https://drive.google.com/uc?id=1m7veNsnd4tyrmtQlDiun6Foz1oL2UDjA)
+![](https://raw.githubusercontent.com/Takezo316/PruebasAutomaticas/master/imgs/docker3.PNG)
+![](https://raw.githubusercontent.com/Takezo316/PruebasAutomaticas/master/imgs/docker4.PNG)
+![](https://raw.githubusercontent.com/Takezo316/PruebasAutomaticas/master/imgs/docker5.PNG)
 
 La diferencia principal entre un DOcker y una Máquina virtual es que Docker es un contenerdor que posee procesos desacoplados del resto del sistema para ejecutar aplicaciones, mientras que una VM consume recursos de Host para crear un kernel y un sistema operativo junto con su hardware.
 
