@@ -17,23 +17,23 @@ Es una herramienta para determinar la calidad de una página web. También puede
 ### Sitios auditados
 Processmaker (https://processmaker.com)
 
-![](https://drive.google.com/uc?id=1837DZAeqEnhlwA2S0k6ftmA5T2Q1icJK)
+![](https://raw.githubusercontent.com/Takezo316/PruebasAutomaticas/master/imgs/processmaker.PNG)
 
 Call of Duty (https://callofduty.com)
 
-![](https://drive.google.com/uc?id=1dHGvbE5VIQJeZ7aBTCiFm26Rd6Fc3AvG)
+![](https://raw.githubusercontent.com/Takezo316/PruebasAutomaticas/master/imgs/callofduty.PNG)
 
 Laracasts (https://laracasts.com)
 
-![](https://drive.google.com/uc?id=1Y_Rdtz69w8yphpdh_EEhei2eLHwCVf2E)
+![](https://raw.githubusercontent.com/Takezo316/PruebasAutomaticas/master/imgs/laracasts.PNG)
 
 PlayStation (https://playstation.com)
 
-![](https://drive.google.com/uc?id=1Tghpc5O6RzbrDU8TjdL6Fo2BuCGinRg0)
+![](https://raw.githubusercontent.com/Takezo316/PruebasAutomaticas/master/imgs/playstation.PNG)
 
 Steam (https://store.steampowered.com/)
 
-![](https://drive.google.com/uc?id=1q3WoH_YFOoOkXht0bOOonFxUm-r8T1OS)
+![](https://raw.githubusercontent.com/Takezo316/PruebasAutomaticas/master/imgs/steam.PNG)
 
 ## ADB
 Es una herramienta de linea de comando que permite realizar conexiones a dispositios para realizar actividades de debug e instalación de aplicaciones.
